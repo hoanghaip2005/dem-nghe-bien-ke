@@ -20,3 +20,6 @@ Bản đồ: dữ liệu OpenStreetMap (ODbL), quãng đường tính bằng OSR
 Ảnh Pexels (miễn phí, không bắt buộc ghi nguồn), số trong tên file là mã ảnh: `hd-bong-da` 4623630, `hd-thung-chai` 36123443, `at-banh-tet` 20214511, `at-muc-nuong` 19316738, `at-phoi-muc` 11669766, `co-to-quoc` 37236528.
 
 Theo yêu cầu, trang không hiện nguồn của nhạc, bản đồ, ảnh cà phê, ảnh hát bài chòi, ảnh mũi Đại Lãnh và ảnh lễ 2026. Giấy phép của các nguồn này cần ghi tên: bổ sung lại hoặc thay trước khi trang lên chính thức.
+
+
+Mã nguồn: github.com/hoanghaip2005/dem-nghe-bien-ke (riêng tư). Trang: https://dem-nghe-bien-ke.vercel.app. Triển khai lại: `npx vercel deploy --prod` ở thư mục này; `vercel.json` chỉ đưa `website/` lên mạng và chặn công cụ tìm kiếm bằng header `X-Robots-Tag` (bỏ cùng `noindex` khi chạy chính thức).

@@ -14,7 +14,7 @@ Tôi là [Họ tên], làm thiết kế và phát triển website. Qua Báo Đ�
 
 Khi tìm lịch diễn, tôi chưa thấy trang riêng nào của chương trình. Vì vậy tôi đã làm sẵn một bản đề xuất để Sở xem thử:
 
-[Đường link bản demo]
+https://dem-nghe-bien-ke.vercel.app
 
 Trang có:
 

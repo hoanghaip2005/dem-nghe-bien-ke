@@ -4,3 +4,6 @@ tu-lieu/
 .vercel/
 node_modules/
 .env*
+
+.vercel
+.env*
